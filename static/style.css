@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: #f1f4f8;
+    font-family: Arial, sans-serif;
+    color: #202630;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.description {
+    margin-bottom: 25px;
+    text-align: center;
+    color: #667085;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.password-row {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c9ced6;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #5364d8;
+    border-color: transparent;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.show-button {
+    padding: 0 18px;
+    background: #e6e9ef;
+}
+
+.check-button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    background: #303b8f;
+    color: white;
+    font-weight: bold;
+}
+
+.check-button:hover {
+    opacity: 0.9;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 1.5;
+}
+
+.success {
+    background: #e4f7e9;
+    color: #176b2c;
+}
+
+.error {
+    background: #ffe9e9;
+    color: #8b2525;
+}
+
+.requirements {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #e1e4e8;
+}
+
+.requirements h2 {
+    font-size: 18px;
+}
+
+.requirements li,
+.result li {
+    margin: 7px 0;
+}
